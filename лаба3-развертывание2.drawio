@@ -1,0 +1,30 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="RcRl7I_cGhu3IKVdJeZv">
+    <mxGraphModel dx="821" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-oUKpJgXBbesoZM5YluR-1" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;direction=south;" value="" vertex="1">
+          <mxGeometry height="290" width="460" x="100" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="-oUKpJgXBbesoZM5YluR-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Компьютер пользователя" vertex="1">
+          <mxGeometry height="30" width="180" x="234" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="-oUKpJgXBbesoZM5YluR-3" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;direction=south;" value="" vertex="1">
+          <mxGeometry height="170" width="300" x="170" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="-oUKpJgXBbesoZM5YluR-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Операционная система" vertex="1">
+          <mxGeometry height="30" width="150" x="234" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="-oUKpJgXBbesoZM5YluR-5" parent="1" style="html=1;dropTarget=0;whiteSpace=wrap;" value="Исполняемый файл .exe" vertex="1">
+          <mxGeometry height="70" width="180" x="219" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="-oUKpJgXBbesoZM5YluR-6" parent="-oUKpJgXBbesoZM5YluR-5" style="shape=module;jettyWidth=8;jettyHeight=4;" value="" vertex="1">
+          <mxGeometry height="20" relative="1" width="20" x="1" as="geometry">
+            <mxPoint x="-27" y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

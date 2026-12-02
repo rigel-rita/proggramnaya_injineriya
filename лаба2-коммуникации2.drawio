@@ -1,0 +1,56 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="bERqNcz3dnV5tsDSwuPY">
+    <mxGraphModel dx="1000" dy="532" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-2" edge="1" parent="1" source="WpgFrlQbxgIyzNrqdyk0-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="WpgFrlQbxgIyzNrqdyk0-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Клиент" vertex="1">
+          <mxGeometry height="60" width="30" x="50" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-4" edge="1" parent="1" source="WpgFrlQbxgIyzNrqdyk0-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="WpgFrlQbxgIyzNrqdyk0-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":Ввод Консоль" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":Программа" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="730" y="220" as="sourcePoint" />
+            <mxPoint x="780" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="250" as="sourcePoint" />
+            <mxPoint x="780" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="250" as="sourcePoint" />
+            <mxPoint x="730" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3. Проверить число()&lt;div&gt;4. [если != 0]: Удвоить число&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="180" x="750" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2. Передать число()&lt;div&gt;5.1. [если != 0]: Вывести результат&lt;/div&gt;&lt;div&gt;5.2. [если == 0] Вывести сообщение 0()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="370" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="WpgFrlQbxgIyzNrqdyk0-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1. Ввод числа()&lt;div&gt;6. Вывод результата()&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="85" y="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

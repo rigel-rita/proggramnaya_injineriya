@@ -1,0 +1,91 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="UAazozwvRNGUpslTCJli">
+    <mxGraphModel dx="1601" dy="507" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Студент" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="74.68" y="310" as="sourcePoint" />
+            <mxPoint x="74.68" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Преподаватель" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-4" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" target="iwUQeLLnDGUj8pUPhpvG-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="129.68" as="sourcePoint" />
+            <mxPoint x="330" y="129.68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=":Система" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="100.00000000000006" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-6" edge="1" parent="1" source="iwUQeLLnDGUj8pUPhpvG-5" style="endArrow=classic;html=1;rounded=0;exitX=0.611;exitY=0.996;exitDx=0;exitDy=0;exitPerimeter=0;" target="iwUQeLLnDGUj8pUPhpvG-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="413.68" y="160" as="sourcePoint" />
+            <mxPoint x="413.68" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-7" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="База данных" vertex="1">
+          <mxGeometry height="50" width="90.32" x="383.68" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-8" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="383.68" y="364.68" as="sourcePoint" />
+            <mxPoint x="100" y="364.68" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0.145;entryY=0;entryDx=0;entryDy=4.35;entryPerimeter=0;" target="iwUQeLLnDGUj8pUPhpvG-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="100" y="160" as="sourcePoint" />
+            <mxPoint x="380" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="90" y="90" as="sourcePoint" />
+            <mxPoint x="90" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="50" as="sourcePoint" />
+            <mxPoint x="90" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="50" as="sourcePoint" />
+            <mxPoint x="70" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2. Получить лабораторную()" vertex="1">
+          <mxGeometry height="30" width="160" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="5. Сдать лабортароную()" vertex="1">
+          <mxGeometry height="30" width="120" x="210" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="6. Проверить лабораторную()" vertex="1">
+          <mxGeometry height="30" width="104" x="218" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4. Записать ссылку()" vertex="1">
+          <mxGeometry height="30" width="104" x="420" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3. Создать папку()" vertex="1">
+          <mxGeometry height="30" width="80" x="182" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1. Выдать работу()" vertex="1">
+          <mxGeometry height="30" width="80" x="-10" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="iwUQeLLnDGUj8pUPhpvG-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="7. Выставить баллы()" vertex="1">
+          <mxGeometry height="40" width="80" x="-10" y="260" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
